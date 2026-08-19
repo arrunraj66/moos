@@ -1,0 +1,7 @@
+build/*
+!build/.gitkeep
+
+*.o
+*.swp
+*.log
+*.sock
